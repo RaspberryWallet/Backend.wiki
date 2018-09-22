@@ -4,7 +4,7 @@ First `register()` is run during module initialization (on request from the Mana
 It should contain all the resets needed for it to work. **It's not the constructor!**
 
 Then `check()` is being called periodically until `true` by Module.java (Manager starts the Module).
-**TODO: Module.java** create a timeout
+**TODO: Module.java** merge timeout for Module.java
 
 `process()` should always call `decrypt()` from parent class (Module) with an anonymous `Decrypter`. Data (encrypted key part from the database) will be automatically provided by Module/Manager class inside `decrypt` and stored in a variable.
 
